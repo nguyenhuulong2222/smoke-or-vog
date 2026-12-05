@@ -102,3 +102,4 @@ timestamp_utc,script,model,status,input_tokens,cached_tokens,output_tokens,reaso
 2026-11-30T04:08:04+00:00,pipeline:localize,muse-spark-1.3,ok,2093,0,1600,1499,,0.009416,run=live_20261130T040743Z
 2026-12-03T18:02:44+00:00,pipeline:localize,muse-spark-1.3,ok,2097,0,1732,1642,,0.009982,run=live_20261203T180219Z
 2026-12-04T23:09:01+00:00,pipeline:localize,muse-spark-1.3,ok,2097,0,784,708,,0.005953,run=live_20261204T230846Z
+2026-12-05T22:41:31+00:00,pipeline:localize,muse-spark-1.3,ok,2097,0,1981,1863,,0.011040,run=live_20261205T224105Z

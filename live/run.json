@@ -2,12 +2,12 @@
  "slug": "live",
  "case": "live",
  "mode": "live",
- "run_id": "live_20261204T230846Z",
+ "run_id": "live_20261205T224105Z",
  "title": {
   "en": "Live now",
   "vi": "Trực tiếp"
  },
- "image_time": "2026-12-04T22:30:00Z",
+ "image_time": "2026-12-05T21:40:00Z",
  "layer": "GOES-West_ABI_GeoColor",
  "verdict": {
   "class": "uncertain",
@@ -19,7 +19,7 @@
   "unconfirmed": []
  },
  "detection": "no_plume",
- "cost_usd": 0.005953,
+ "cost_usd": 0.01104,
  "models": [
   {
    "stage": "2 Localize",
@@ -52,7 +52,7 @@
    "src": "image.jpg",
    "full": "image_full.jpg",
    "layer": "GOES-West_ABI_GeoColor",
-   "time": "2026-12-04T22:30:00Z",
+   "time": "2026-12-05T21:40:00Z",
    "source": "NASA GIBS WMS"
   },
   "adp": {
@@ -66,11 +66,11 @@
   "spark": {
    "src": "spark_boxes.jpg",
    "full": "spark_boxes_full.jpg",
-   "scene": "The entire image frame is uniformly black with no visible land, ocean, clouds, sun glint, haze, smoke, or volcanic plume. The main Hawaiian Islands and the referenced summit positions are not discernible, indicating nighttime conditions or missing/no valid true-color data.",
-   "cloud_cover": "clear",
+   "scene": "True-color view of the main Hawaiian Islands with the large island in the southeast and smaller islands extending northwest. Scattered white cumulus and thin cirrus across northern waters and in a broken band to the south, with white clouds banked over windward east and north slopes of the islands. Central ocean is mostly dark and clear. No distinct gray, brown or hazy streak separate from ordinary bright white cloud is visible around the large island or elsewhere.",
+   "cloud_cover": "partly",
    "plumes": [],
    "model": "muse-spark-1.3",
-   "cost_usd": 0.005953
+   "cost_usd": 0.01104
   },
   "sam": {
    "src": null,
@@ -93,14 +93,14 @@
     "source": "Open-Meteo forecast (current)",
     "sites": {
      "kilauea_summit": {
-      "time": "2026-12-04T23:00",
-      "speed_kmh": 18.3,
-      "from_deg": 31
+      "time": "2026-12-05T22:30",
+      "speed_kmh": 20.3,
+      "from_deg": 33
      },
      "mauna_loa_summit": {
-      "time": "2026-12-04T23:00",
-      "speed_kmh": 4.8,
-      "from_deg": 283
+      "time": "2026-12-05T22:30",
+      "speed_kmh": 6.2,
+      "from_deg": 303
      }
     }
    },
@@ -108,22 +108,22 @@
     "source": "Kahu Ola /api/firms/hotspots?include_volcanic=1 (VIIRS NOAA-20/21 NRT, rolling 24 h)",
     "fire_clusters": [],
     "volcanic_thermal_excluded": {
-     "kilauea-summit": 44
+     "kilauea-summit": 20
     }
    },
    "volcano_status": {
     "source": "USGS Hawaiian Volcano Observatory notices via HANS public API (https://volcanoes.usgs.gov/hans-public/api/search/search)",
-    "valid_at": "2026-12-04T23:08:51.391414+00:00",
+    "valid_at": "2026-12-05T22:41:09.245545+00:00",
     "volcanoes": {
      "kilauea": {
       "alert_level": "ADVISORY",
       "aviation_color": "YELLOW",
       "erupting": "episodic_pause",
-      "activity_summary": "The Halemaʻumaʻu eruption at the summit of Kīlauea is paused following lava fountaining episode 57. Forecast models indicate the next episode is likely sometime between December 8 and 14, with December 9-10 most likely. Overview: Last night, glow was observed at the north and southwest eruptive vents in Halemaʻumaʻu.",
+      "activity_summary": "The Halemaʻumaʻu eruption at the summit of Kīlauea is paused following lava fountaining episode 57. Steady inflation continues and forecast models indicate episode 58 is likely sometime between December 7 and 13, with December 9-10 most likely. Overview: Last night, glow was observed at the north and southwest eruptive vents in Halemaʻumaʻu.",
       "notice_type": "DU",
-      "notice_sent_utc": "2026-12-04 18:48:10",
-      "notice_id": "DOI-USGS-HVO-2026-12-04T18:09:52+00:00",
-      "notice_url": "https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-HVO-2026-12-04T18:09:52+00:00"
+      "notice_sent_utc": "2026-12-05 18:08:08",
+      "notice_id": "DOI-USGS-HVO-2026-12-05T17:38:27+00:00",
+      "notice_url": "https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-HVO-2026-12-05T17:38:27+00:00"
      },
      "mauna_loa": {
       "alert_level": "NORMAL",
