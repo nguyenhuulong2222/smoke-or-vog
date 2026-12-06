@@ -2,12 +2,12 @@
  "slug": "live",
  "case": "live",
  "mode": "live",
- "run_id": "live_20261205T224105Z",
+ "run_id": "live_20261206T035202Z",
  "title": {
   "en": "Live now",
   "vi": "Trực tiếp"
  },
- "image_time": "2026-12-05T21:40:00Z",
+ "image_time": "2026-12-06T03:10:00Z",
  "layer": "GOES-West_ABI_GeoColor",
  "verdict": {
   "class": "uncertain",
@@ -19,7 +19,7 @@
   "unconfirmed": []
  },
  "detection": "no_plume",
- "cost_usd": 0.01104,
+ "cost_usd": 0.007403,
  "models": [
   {
    "stage": "2 Localize",
@@ -52,7 +52,7 @@
    "src": "image.jpg",
    "full": "image_full.jpg",
    "layer": "GOES-West_ABI_GeoColor",
-   "time": "2026-12-05T21:40:00Z",
+   "time": "2026-12-06T03:10:00Z",
    "source": "NASA GIBS WMS"
   },
   "adp": {
@@ -66,11 +66,11 @@
   "spark": {
    "src": "spark_boxes.jpg",
    "full": "spark_boxes_full.jpg",
-   "scene": "True-color view of the main Hawaiian Islands with the large island in the southeast and smaller islands extending northwest. Scattered white cumulus and thin cirrus across northern waters and in a broken band to the south, with white clouds banked over windward east and north slopes of the islands. Central ocean is mostly dark and clear. No distinct gray, brown or hazy streak separate from ordinary bright white cloud is visible around the large island or elsewhere.",
+   "scene": "Nighttime true-color view of the Hawaiian Islands chain from northwest to southeast with landmasses dimly visible and scattered lights. Gray low cloud bands are present over the western and southwestern ocean, with darker clear ocean over the central and eastern areas. No distinct haze or plume structure separable from ordinary clouds is visible.",
    "cloud_cover": "partly",
    "plumes": [],
    "model": "muse-spark-1.3",
-   "cost_usd": 0.01104
+   "cost_usd": 0.007403
   },
   "sam": {
    "src": null,
@@ -93,14 +93,14 @@
     "source": "Open-Meteo forecast (current)",
     "sites": {
      "kilauea_summit": {
-      "time": "2026-12-05T22:30",
-      "speed_kmh": 20.3,
-      "from_deg": 33
+      "time": "2026-12-06T03:45",
+      "speed_kmh": 22.8,
+      "from_deg": 12
      },
      "mauna_loa_summit": {
-      "time": "2026-12-05T22:30",
-      "speed_kmh": 6.2,
-      "from_deg": 303
+      "time": "2026-12-06T03:45",
+      "speed_kmh": 2.2,
+      "from_deg": 294
      }
     }
    },
@@ -108,12 +108,12 @@
     "source": "Kahu Ola /api/firms/hotspots?include_volcanic=1 (VIIRS NOAA-20/21 NRT, rolling 24 h)",
     "fire_clusters": [],
     "volcanic_thermal_excluded": {
-     "kilauea-summit": 20
+     "kilauea-summit": 6
     }
    },
    "volcano_status": {
     "source": "USGS Hawaiian Volcano Observatory notices via HANS public API (https://volcanoes.usgs.gov/hans-public/api/search/search)",
-    "valid_at": "2026-12-05T22:41:09.245545+00:00",
+    "valid_at": "2026-12-06T03:52:05.200965+00:00",
     "volcanoes": {
      "kilauea": {
       "alert_level": "ADVISORY",
