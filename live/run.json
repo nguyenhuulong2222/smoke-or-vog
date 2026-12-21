@@ -2,12 +2,12 @@
  "slug": "live",
  "case": "live",
  "mode": "live",
- "run_id": "live_20261220T232246Z",
+ "run_id": "live_20261221T225702Z",
  "title": {
   "en": "Live now",
   "vi": "Trực tiếp"
  },
- "image_time": "2026-12-20T22:10:00Z",
+ "image_time": "2026-12-21T22:00:00Z",
  "layer": "GOES-West_ABI_GeoColor",
  "verdict": {
   "class": "uncertain",
@@ -19,7 +19,7 @@
   "unconfirmed": []
  },
  "detection": "no_plume",
- "cost_usd": 0.00987,
+ "cost_usd": 0.008901,
  "models": [
   {
    "stage": "2 Localize",
@@ -52,7 +52,7 @@
    "src": "image.jpg",
    "full": "image_full.jpg",
    "layer": "GOES-West_ABI_GeoColor",
-   "time": "2026-12-20T22:10:00Z",
+   "time": "2026-12-21T22:00:00Z",
    "source": "NASA GIBS WMS"
   },
   "adp": {
@@ -66,11 +66,11 @@
   "spark": {
    "src": "spark_boxes.jpg",
    "full": "spark_boxes_full.jpg",
-   "scene": "True-color satellite view of the main Hawaiian Islands with the Big Island in the southeast and the smaller islands extending to the northwest, with extensive white cumulus and cirrus clouds across the north, west and south and a large cloud-free dark ocean area in the center, no distinct gray-brown haze separate from cloud visible.",
+   "scene": "True-color satellite view of the main Hawaiian Islands from Kauai in the northwest to Hawaii Island in the southeast, with widespread white cumulus and cirrus clouds over ocean and around islands and large areas of dark open ocean in the central and south-central region. No distinct gray or brown haze streak clearly separable from ordinary clouds is visible.",
    "cloud_cover": "mostly",
    "plumes": [],
    "model": "muse-spark-1.3",
-   "cost_usd": 0.00987
+   "cost_usd": 0.008901
   },
   "sam": {
    "src": null,
@@ -93,14 +93,14 @@
     "source": "Open-Meteo forecast (current)",
     "sites": {
      "kilauea_summit": {
-      "time": "2026-12-20T23:15",
+      "time": "2026-12-21T22:45",
       "speed_kmh": 19.3,
-      "from_deg": 25
+      "from_deg": 14
      },
      "mauna_loa_summit": {
-      "time": "2026-12-20T23:15",
-      "speed_kmh": 8.3,
-      "from_deg": 292
+      "time": "2026-12-21T22:45",
+      "speed_kmh": 12.5,
+      "from_deg": 290
      }
     }
    },
@@ -108,22 +108,22 @@
     "source": "Kahu Ola /api/firms/hotspots?include_volcanic=1 (VIIRS NOAA-20/21 NRT, rolling 24 h)",
     "fire_clusters": [],
     "volcanic_thermal_excluded": {
-     "kilauea-summit": 44
+     "kilauea-summit": 41
     }
    },
    "volcano_status": {
     "source": "USGS Hawaiian Volcano Observatory notices via HANS public API (https://volcanoes.usgs.gov/hans-public/api/search/search)",
-    "valid_at": "2026-12-20T23:22:51.453260+00:00",
+    "valid_at": "2026-12-21T22:57:07.130989+00:00",
     "volcanoes": {
      "kilauea": {
       "alert_level": "ADVISORY",
       "aviation_color": "YELLOW",
       "erupting": "episodic_pause",
-      "activity_summary": "The ongoing summit eruption of Kīlauea is paused after the end of episode 58 fountaining on December 14. Based on preliminary models, the next fountain episode is likely to occur between December 26 and January 5. Overview: The Halemaʻumaʻu eruption has been paused since the end of episode 58 on the morning of December 14.",
+      "activity_summary": "The ongoing summit eruption of Kīlauea is paused. Based on preliminary models, episode 59 is likely to occur between December 27 and January 5. Overview: The Halemaʻumaʻu eruption has been paused since the end of episode 58 on the morning of December 14.",
       "notice_type": "DU",
-      "notice_sent_utc": "2026-12-20 18:22:09",
-      "notice_id": "DOI-USGS-HVO-2026-12-20T16:54:06+00:00",
-      "notice_url": "https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-HVO-2026-12-20T16:54:06+00:00"
+      "notice_sent_utc": "2026-12-21 19:52:27",
+      "notice_id": "DOI-USGS-HVO-2026-12-21T18:24:00+00:00",
+      "notice_url": "https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-HVO-2026-12-21T18:24:00+00:00"
      },
      "mauna_loa": {
       "alert_level": "NORMAL",
