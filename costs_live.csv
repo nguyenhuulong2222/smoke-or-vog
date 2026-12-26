@@ -160,3 +160,7 @@ timestamp_utc,script,model,status,input_tokens,cached_tokens,output_tokens,reaso
 2026-12-26T02:13:47+00:00,pipeline:sam,sam-3.1,ok,,,,,1 image,0.002500,run=live_20261226T021304Z; box+point; outcome=completed
 2026-12-26T02:13:48+00:00,pipeline:sam,sam-3.1,ok,,,,,1 image,0.002500,run=live_20261226T021304Z; box+point:pass2; outcome=completed
 2026-12-26T20:04:45+00:00,pipeline:localize,muse-spark-1.3,ok,2095,0,942,890,,0.006622,run=live_20261226T200420Z
+2026-12-26T23:36:34+00:00,pipeline:localize,muse-spark-1.3,ok,2099,0,1139,962,,0.007464,run=live_20261226T233558Z
+2026-12-26T23:36:36+00:00,pipeline:sam,sam-3.1,ok,,,,,1 image,0.002500,run=live_20261226T233558Z; box; outcome=completed
+2026-12-26T23:36:36+00:00,pipeline:sam,sam-3.1,ok,,,,,1 image,0.002500,run=live_20261226T233558Z; box+point; outcome=completed
+2026-12-26T23:36:38+00:00,pipeline:sam,sam-3.1,ok,,,,,1 image,0.002500,run=live_20261226T233558Z; box+point:pass2; outcome=completed
