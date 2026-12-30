@@ -2,12 +2,12 @@
  "slug": "live",
  "case": "live",
  "mode": "live",
- "run_id": "live_20261229T220847Z",
+ "run_id": "live_20261230T032710Z",
  "title": {
   "en": "Live now",
   "vi": "Trực tiếp"
  },
- "image_time": "2026-12-29T20:50:00Z",
+ "image_time": "2026-12-30T02:40:00Z",
  "layer": "GOES-West_ABI_GeoColor",
  "verdict": {
   "class": "uncertain",
@@ -19,7 +19,7 @@
   "unconfirmed": []
  },
  "detection": "no_plume",
- "cost_usd": 0.011968,
+ "cost_usd": 0.006283,
  "models": [
   {
    "stage": "2 Localize",
@@ -52,25 +52,25 @@
    "src": "image.jpg",
    "full": "image_full.jpg",
    "layer": "GOES-West_ABI_GeoColor",
-   "time": "2026-12-29T20:50:00Z",
+   "time": "2026-12-30T02:40:00Z",
    "source": "NASA GIBS WMS"
   },
   "adp": {
-   "state": "detected",
-   "candidates": 1,
+   "state": "no_qualifying_detection",
+   "candidates": 0,
    "reason": null,
    "meaning_of_absence": "No qualifying satellite detection. Does NOT mean there is no haze or smoke.",
-   "src": "adp.jpg",
-   "full": "adp_full.jpg"
+   "src": null,
+   "full": null
   },
   "spark": {
    "src": "spark_boxes.jpg",
    "full": "spark_boxes_full.jpg",
-   "scene": "True-color satellite view of the main Hawaiian Islands from Niihau and Kauai in the northwest through Oahu, Molokai, Maui in the center to the Island of Hawaii in the southeast. Extensive white cumulus and stratocumulus clouds cover much of the north and south, with dark ocean visible in the west-central channel and west of Hawaii. The Island of Hawaii is partly clear showing brown terrain in the southeast, with white clouds banked along its northern and eastern sides and curving around the south.",
-   "cloud_cover": "mostly",
+   "scene": "Fully black image with no visible land, ocean, clouds, or haze; the main Hawaiian Islands cannot be discerned in the 0-1000 frame.",
+   "cloud_cover": "clear",
    "plumes": [],
    "model": "muse-spark-1.3",
-   "cost_usd": 0.011968
+   "cost_usd": 0.006283
   },
   "sam": {
    "src": null,
@@ -93,19 +93,19 @@
     "source": "Open-Meteo forecast (current)",
     "sites": {
      "kilauea_summit": {
-      "time": "2026-12-29T22:00",
-      "speed_kmh": 12.5,
-      "from_deg": 50
+      "time": "2026-12-30T03:15",
+      "speed_kmh": 21.7,
+      "from_deg": 24
      },
      "mauna_loa_summit": {
-      "time": "2026-12-29T22:00",
-      "speed_kmh": 3.9,
-      "from_deg": 344
+      "time": "2026-12-30T03:15",
+      "speed_kmh": 2.1,
+      "from_deg": 52
      },
      "fire_cluster_1": {
-      "time": "2026-12-29T22:00",
-      "speed_kmh": 9.4,
-      "from_deg": 282
+      "time": "2026-12-30T03:15",
+      "speed_kmh": 9.8,
+      "from_deg": 352
      }
     }
    },
@@ -121,12 +121,12 @@
      }
     ],
     "volcanic_thermal_excluded": {
-     "kilauea-summit": 102
+     "kilauea-summit": 161
     }
    },
    "volcano_status": {
     "source": "USGS Hawaiian Volcano Observatory notices via HANS public API (https://volcanoes.usgs.gov/hans-public/api/search/search)",
-    "valid_at": "2026-12-29T22:08:51.704116+00:00",
+    "valid_at": "2026-12-30T03:27:15.486430+00:00",
     "volcanoes": {
      "kilauea": {
       "alert_level": "ADVISORY",
